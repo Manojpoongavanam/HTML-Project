@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAPMU</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            margin-top: 0;
+        }
+
+        .Body {
+
+
+            overflow-x: hidden;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+
+        .Page1 {
+
+            width: 100vw;
+            height: 100vh;
+            background-color: rgb(233, 202, 118, 0.5);
+            background-image: url('Stand.jpg');
+         
+            
+            background-size: cover;
+        }   
+
+        .page2 {
+            width: 100vw;
+            height: 100vh;
+        
+            background-image: url('White1.jpg');
+            background-size: cover;
+        }
+
+        .Page3 {
+            width: 100vw;
+            height: 100vh;
+             background-image: url('White2.jpg');
+            background-size: cover;
+
+        }
+
+        .Page4 {
+           
+           width: 100vw;
+        height: 100vh;
+         background-image: url('White2.jpg');
+            background-size: cover;
+           
+
+        }
+
+        .Header {
+
+            display: flex;
+            background-color: rgba(33, 34, 34, 0.6);
+            height: 70px;
+            color: rgb(34, 137, 228);
+            position: fixed;
+            width: 100%;
+            
+
+        }
+
+        .TOP {
+
+            margin-left: 80px;
+            background-color: rgb(250, 250, 250, 0.0);
+            border: none;
+            font-size: 16px;
+            font-weight: bolder;
+
+
+        }
+
+        .Topright {
+            margin-left: 250px;
+            background-color: rgb(250, 250, 250, 0.0);
+            border: none;
+            font-size: 16px;
+            font-weight: bolder;
+
+
+        }
+
+        .Topmiddle {
+            margin-left: 200px;
+            margin-top: 15px;
+        }
+
+        a {
+            color: rgb(7, 54, 95);
+            text-decoration: none;
+
+        }
+
+        .Container {
+
+            display: flex;
+        }
+
+        .Left {
+            color: rgb(236, 237, 238);
+            width: 50%;
+            font-size: 25px;
+            margin: 300px 50px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        b {
+            font-size: 25px;
+        }
+
+        .Right {
+            width: 38%;
+            height: 470PX;
+            color: rgb(8, 8, 8);
+            background-color: rgba(241, 197, 161, 0.7);
+            margin: 130px 50px;
+            border-radius: 20px;
+
+
+        }
+
+        .Logo {
+            font-size: 30px;
+            
+            margin-top: 7px;
+            color: rgb(236, 86, 17);
+        }
+
+        form {
+            margin-left: 30px;
+        }
+
+        .DestSelect {
+            padding: 5px;
+            padding-right: 200px;
+
+        }
+
+        .Memselect {
+            padding: 5px;
+            padding-right: 100px;
+        }
+
+        .Dateselect {
+            padding: 5px;
+        }
+
+        .Date {
+            display: flex;
+        }
+
+        .But {
+            padding: 5px 20px;
+            margin-left: 200px;
+
+            background-color: rgba(248, 248, 237, 0.5);
+            border-radius: 2px;
+            color: rgb(5, 5, 5);
+
+        }
+
+        label {
+            margin-left: 50px;
+        }
+
+        input,
+        select {
+            margin: 10px 50px;
+            color: rgb(7, 6, 6);
+            background-color: rgba(241, 241, 230, 0.9);
+            border-radius: 5px;
+            border: transparent black;
+
+        }
+
+        body {
+            background-color: white;
+            background-size: contain;
+            width: 90%;
+            height: 600px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+
+        .Container1 {
+            display: flex;
+        }
+
+        .Box1 {
+            width: 50%;
+            margin-top: 100px;
+        }
+
+        .Box2 {
+            width: 50%;
+            font-size: 20px;
+
+            margin: auto;
+            margin-top: 15%;
+        }
+
+        a {
+            color: aliceblue;
+            text-decoration: none;
+
+        }
+
+    .Topic {
+            text-align: center;
+            padding-top: 100px;
+            
+        }
+        .Container2 {
+
+           margin-left: 200px;
+            margin-top: 30px;
+
+        }
+
+        .Line1 {
+            display: flex;
+        }
+
+        .Line2 {
+            display: flex;
+        }
+
+        .post1 {
+            margin: 20px 40px;
+        }
+        .Top2{
+            padding-top: 50px;
+        }
+        
+
+        .Pack1 {
+            background-color: rgb(189, 241, 241);
+            margin: 5px;
+        }
+
+        .Packbot {
+            margin: 10px 20px;
+        }
+
+        .Pack {
+            margin-top: 100px;
+            display: flex;
+        }
+
+        
+        .Page5{
+            width: 100vw;
+            height: 100vh;
+            
+            background-color: rgb(7, 6, 14);
+            color: rgb(202, 197, 197);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+          
+        }
+        .Container4{
+            display: flex;
+           margin-left: 200px;
+           margin-right: 200px;
+        }
+        .Boxs1{
+            width: 20%;
+            margin-top: 200Px;
+            margin-right: 100px;
+        }
+        .Boxs2{
+            width: 20%;
+            margin-top: 200Px;
+        }
+        .Boxs3{
+            width:30%;
+            margin-top: 200Px;
+        }
+        .Boxs4{
+            width: 30%;
+            margin-top: 200Px;
+        }
+        .Bot{
+            border: none;
+            background-color: rgb(7, 6, 14);
+            color: rgb(102, 101, 101);
+            margin-top: 20px;
+        }
+        .Heading{
+            margin-bottom: 40px;
+        }
+        .Gray{
+            color: rgb(102, 101, 101);
+
+        }
+        .Footer{
+            text-align: center;
+            margin-top: 100px;
+             color: rgb(102, 101, 101);
+        }
+        .Formicon{
+text-align: center;
+        }
+        
+        i{
+            margin: 10px;
+            margin-top: 20px;
+        }
+    </style>
+
+
+</head>
+<!-- ----------------------------------------- -->
+
+<body class="Body">
+    <div class="Page1">
+        <div class="Header">
+           <a href="#Home"><i class="fa-solid fa-earth-americas" style="color: #f54105; font-size:40px; margin:10px 5px"></i></a>
+            <H1 class="Logo"> MapMu </H1>
+            <div class="Topmiddle"> <button class="TOP"><a href="Index.html">Home</a></button>
+                <button class="TOP"><a href="#About">About</a></button>
+                <button class="TOP"><a href="#Gallery">Gallery</a></button>
+                <button class="TOP"><a href="#Package">Package</a></button>
+                <button class="TOP"><a href="#Contact">Contact</a></button>
+            </div>
+
+            <button class="Topright"><a href="" style="color: rgb(236, 86, 17)">Log In/Sign Up</a></button>
+
+        </div>
+        <div class="Container" id="Home">
+            <div class="Left">
+                <H2>Discover Your Perfect <br>Journey</H2><br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>Ipsam expedita dignissimos sed distinctio
+                    voluptas minus <br>voluptates, quisquam eveniet quas dolorem molestiae.</p>
+            </div>
+            <div class="Right">
+                <form action="MapMu.html">
+                    <h3 style="text-align: center;margin-top:10px;margin-bottom:10px">Plan Your Adventure</h3>
+                    <label for="Destination">Destination :</label><br>
+                    <select name="Destination" id="Destination" class="DestSelect">
+                        <option value="">Choose Your Destination </option>
+                        <option value="">Paris</option>
+                        <option value="">Dubai</option>
+                        <option value="">London</option>
+                        <option value="">Rome</option>
+                        <option value="">Bali</option>
+                        <option value="">New York</option>
+                    </select><br>
+
+                    <label for="Start-date">Departure Date :</label>
+
+                    <label for="End-date" style="margin-left: 104px;">Return Date :</label><br>
+
+                    <input type="Date" name="Start-date" id="Start-date" class="Dateselect"
+                        style="padding-right:50px ;">
+                    <input type="Date" name="End-date" id="End-date" class="Dateselect"
+                        style="margin-left: 49px;padding-right:50px ;"><br>
+                    <label for="Adults">Adults :</label>
+                    <label for="Children" style="margin-left: 165px;">Children :</label><br>
+                    <select name="Adults" id="Adults" class="Memselect">
+                        < <option value="">1 Adult</option>
+                            <option value="">2 Adult</option>
+                            <option value="">3 Adult</option>
+                            <option value="">4 Adult</option>
+                    </select>
+
+                    <select name="Children" id="Children" class="Memselect" style="margin-left: 50px;">
+                        <option value="">No Children</option>
+                        <option value="">1 Children</option>
+                        <option value="">2 Children</option>
+                        <option value="">3 Children</option>
+                        <option value="">4 Children</option>
+                    </select><br>
+                    <label for="">Tour Type :</label><br>
+
+                    <select name="Type" id="Type" style="padding: 5px ;padding-right: 210px;">
+                         <option value=""> Select Tour Type</option>
+                            <option value="">sightseeing tours</option>
+                            <option value="">adventure tours</option>
+                            <option value="">cultural/historical tours</option>
+                            <option value="">specialty tours</option>
+                    </select>
+                    <button type="submit" class="But">Find your Perfect Trip</button><br><br>
+                    <h4 style="text-align: center;">Or Connect with Us</h4>
+                    <div class="Formicon"><a href="https://www.facebook.com/login/"><i class="fa-brands fa-facebook" style="color: #6099fb;font-size:30px;"></i></a><a href="https://www.youtube.com/"><i class="fa-brands fa-youtube" style="color: #f20202;font-size:30px;"></i></a><a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram" style="color: #ff7b00;font-size:30px;"></i></a></div>
+
+                </form>
+            </div>
+
+
+        </div>
+    </div>
+
+    <div class="page2" id="About">
+        <div class="Container1">
+            <div class=" Box1">
+                <img src="Home.jpg" alt="world tour" width="100%" height="500px" style="border-radius:25% ;">
+
+            </div>
+            <div class="Box2">
+                <H1 style="color: rgb(236, 86, 17);; margin-bottom:50px"> About us</H1>
+                <h2>Explore All Corners of the World With Us</h2><br>
+                <h3>A travel company connects people to unforgettable destinations worldwide, offering tours, holiday
+                    packages, and unique cultural experiences. From tropical beaches to historic landmarks, </h3>
+            </div>
+
+        </div>
+    </div>
+    <div class="Page3" id="Gallery">
+        <div class="Topic" style="color: rgb(236, 86, 17);">
+            <h1>Gallery</h1>
+            <h2 style="color: rgb(73, 68, 68);">Step into a world of breathtaking destinations through our curated
+                gallery.</h2>
+        </div>
+        <div class="Container2">
+            <div class="Line1">
+                <div class="post1"><img src="Newyork.jpg" alt="newyork image" width="300px" height="200px"><br>
+                    <Caption>Newyork </Caption> <button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://www.efexploreamerica.com/educational-tours/collections/new-york-class-trips?sourcecode=PS_G_EA_NB_DESTINATIONS&utm_source=google&utm_campaign=ea_nb_destinations&utm_medium=ppc&utm_segment=teacher&gad_source=1&gad_campaignid=21742272379&gbraid=0AAAAAD_RZ40JDFLPr6FBPyUoz7J5_IcOj&gclid=Cj0KCQjwhO3DBhDkARIsANxrhTprQfYatQOB4daamhnIeiNZLcgHC38FA4TrZzSCm1tA8SOOF44PFqQaAqofEALw_wcB">05
+                            Places</a></button>
+                </div>
+                <div class="post1"> <img src="Landon.jpg" alt="Landon image" width="300px" height="200px"><br>
+                    <Caption>Landon </Caption> <button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://www.tripadvisor.in/Attractions-g186338-Activities-London_England.html">07
+                            Places</a></button>
+                </div>
+                <div class="post1"> <img src="Paris.jpg" alt="Paris image" width="300px" height="200px"><br>
+                    <Caption>Paris </Caption><button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://destinationlesstravel.com/tours-day-trips-in-paris-france/?gad_source=1&gad_campaignid=22158931679&gbraid=0AAAAACt_Ic9PabPVpXEBK31l-gou-7gjh&gclid=CjwKCAjwp_LDBhBCEiwAK7Fnkp8u6IA7Im2-WTq96ex65W3XmLEcQX6HJ3u0CjWH5RmLzwyYLTXKrBoCDisQAvD_BwE">08
+                            Places</a></button>
+                </div>
+            </div>
+            <div class="Line2">
+                <div class="post1"> <img src="Bali.jpg" alt="Bali image" width="300px" height="200px"><br>
+                    <Caption>Bali </Caption><button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://www.makemytrip.com/tripideas/places-to-visit-in-bali">10 Places</a></button>
+                </div>
+                <div class="post1"> <img src="Rome.jpg" alt="Rome image" width="300px" height="200px"><br>
+                    <Caption>Rome </Caption><button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://www.tripadvisor.in/Attractions-g187791-Activities-Rome_Lazio.html">07
+                            Places</a></button>
+                </div>
+                <div class="post1"> <img src="Dubai.jpg" alt="Dubai image" width="300px" height="200px"><br>
+                    <Caption>Dubai </Caption><button
+                        style="border-radius:5px ; background-color: rgb(137, 185, 24);border:0.5px solid; color:white; padding:5px"><a
+                            href="https://www.tripadvisor.in/Attractions-g295424-Activities-Dubai_Emirate_of_Dubai.html">05
+                            Places</a></button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="Page4" id="Package">
+        <div class="Container3">
+            <div class="Top2" style="text-align: center;">
+                <h1 style="color: rgb(236, 86, 17); padding-top:50px;">Package</h1>
+                <h2>Special Offers</h2>
+                <h3 style="color: rgb(73, 68, 68);">TAKE A LOOK AT THESE OFFERS</h3>
+            </div>
+        </div>
+
+        <div class="Pack">
+            <div class="Pack1">
+                <img src="Newyork.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>Newyork (5days)</caption>
+                    <h3>$800</h3>
+                </div>
+            </div>
+            <div class="Pack1">
+                <img src="landon.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>Landon (7days)</caption>
+                    <h3>$600</h3>
+                </div>
+            </div>
+            <div class="Pack1">
+                <img src="Paris.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>paris (10days)</caption>
+                    <h3>$750</h3>
+                </div>
+            </div>
+            <div class="Pack1">
+                <img src="Bali.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>Bali (7days)</caption>
+                    <h3>$900</h3>
+                </div>
+            </div>
+            <div class="Pack1">
+                <img src="Dubai.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>Dubai (8days)</caption>
+                    <h3>$1000</h3>
+                </div>
+            </div>
+            <div class="Pack1">
+                <img src="Rome.jpg" alt="" width="250px" height="300px"><br>
+                <div class="Packbot">
+                    <caption>Rome (6days)</caption>
+                    <h3>$850</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="Page5" id="Contact">
+    
+       <div class="Container4"> 
+         <div class="Boxs1"><h1 class="Heading">MapMu <a href="#Home"><i class="fa-solid fa-earth-americas" style="color: #f54105; font-size:40px; margin:10px 5px" ></i></a></i></h1><br><p class="Gray">Lorem ipsum dolor sit amet consectetur adipisicing elit. In dolore molestias omnis sapiente quis ab veritatis libero hic voluptatibus iure?</p><div class="Formicon"><a href="https://www.facebook.com/login/"><i class="fa-brands fa-facebook" style="color: #6099fb;font-size:30px;"></i></a><a href="https://www.youtube.com/"><i class="fa-brands fa-youtube" style="color: #f20202;font-size:30px;"></i></a><a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram" style="color: #ff7b00;font-size:30px;"></i></a></div></div>
+        <div class="Boxs2"> <h1 class="Heading">Information</h1>
+            <button class="Bot"><a href="#About" style=" color: rgb(102, 101, 101);">About</a></button><br>
+             <button class="Bot">Service</button><br>
+              <button class="Bot">Terms and Conditions</button><br>
+               <button class="Bot">Become a partner</button><br>
+                <button class="Bot">Best Price Gurantee</button><br>
+                 <button class="Bot">Privacy and policy</button>
+        </div>
+        <div class="Boxs3"><h1 class="Heading">Customer Support</h1>
+        <button class="Bot">FAQ</button><br>
+        <button class="Bot">Payment Option</button><br>
+        <button class="Bot">Booking Tips</button><br>
+        <button class="Bot">How it works</button><br>
+        <button class="Bot">Contact Us</button>
+    </div>
+        <div class="Boxs4"> <h1 class="Heading">Have a Questions?</h1>
+        <h4 class="Gray">Address  : 203 Fake St. Mountain View, San Francisco, California,USA</h4><br>
+    <h4 class="Gray">PH: +800-488-0134</h4><br>
+<h4 class="Gray">Mail: MapMu@yourdomain.com</h4></div>
+</div>
+<h4 class="Footer">Copyright © 2025 All rights reserved | This Template is made by Manojkumar</h4>
+</div>
+
+</body>
+
+</html>
